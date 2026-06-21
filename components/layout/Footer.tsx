@@ -10,10 +10,10 @@ export function Footer() {
           <a href={`mailto:${siteConfig.email}`} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="Email Mohinur">
             <Mail className="h-4 w-4" aria-hidden />
           </a>
-          <a href={siteConfig.socials.github} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="View GitHub profile" target="_blank" rel="noreferrer">
+          <a href={siteConfig.socials.github} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="View GitHub profile" target="_blank" rel="noopener noreferrer">
             <Github className="h-4 w-4" aria-hidden />
           </a>
-          <a href={siteConfig.socials.linkedin} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="View LinkedIn profile" target="_blank" rel="noreferrer">
+          <a href={siteConfig.socials.linkedin} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="View LinkedIn profile" target="_blank" rel="noopener noreferrer">
             <Linkedin className="h-4 w-4" aria-hidden />
           </a>
         </div>

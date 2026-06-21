@@ -7,10 +7,17 @@ import { siteConfig } from "@/data/siteConfig";
 const proofItems = [
   { label: "Education", value: "MS Data Science, GPA 3.9" },
   { label: "Current role", value: "Research Assistant in AI & Data Mining" },
-  { label: "Core stack", value: "Python, SQL, ML, GIS, OCR, ETL" }
+  { label: "Core systems", value: "AI, GIS, OCR, computer vision, data pipelines" }
 ];
 
-const roleTargets = ["Data Science", "Machine Learning", "AI Research", "Research Software", "Software Engineering"];
+const roleTargets = [
+  "Research Infrastructure",
+  "Geospatial Analytics",
+  "Computer Vision",
+  "Data Mining & OCR",
+  "AI Systems",
+  "Machine Learning"
+];
 
 export function Hero() {
   return (
@@ -19,16 +26,16 @@ export function Hero() {
         <MotionReveal>
           <p className="inline-flex items-center gap-2 rounded-full border border-accent-100 bg-accent-50 px-3 py-1 text-sm font-semibold text-accent-700 dark:border-accent-500/20 dark:bg-accent-500/10 dark:text-accent-100">
             <Sparkles className="h-4 w-4" aria-hidden />
-            Data Science · ML · AI · Research Software
+            Data Science · AI Systems · Research Infrastructure
           </p>
           <h1 className="mt-5 max-w-4xl text-4xl font-semibold tracking-tight text-ink-950 dark:text-white sm:text-6xl lg:text-7xl">
-            Mohinur Yusufjanova builds data systems for research and real-world decisions.
+            Building AI systems, research data infrastructure, geospatial analytics, and information extraction pipelines.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-8 text-ink-700 dark:text-ink-300 sm:text-lg">
             I&apos;m Mohinur Yusufjanova, a Master&apos;s student in Data Science at Colorado
-            School of Mines. I build reproducible data workflows, machine learning
-            models, geospatial analyses, and research pipelines that turn messy
-            real-world data into structured insight.
+            School of Mines. I work with messy real-world data across research, energy,
+            geospatial analysis, computer vision, OCR, and machine learning to build
+            reproducible workflows for analysis and decision-making.
           </p>
           <div className="mt-6 flex flex-wrap gap-2" aria-label="Target roles">
             {roleTargets.map((role) => (
@@ -77,8 +84,9 @@ export function Hero() {
             <div className="mt-6 border-t border-ink-200 pt-5 dark:border-white/10">
               <p className="text-sm font-semibold text-ink-950 dark:text-white">Current focus</p>
               <p className="mt-2 text-sm leading-6 text-ink-600 dark:text-ink-300">
-                Currently building AI and data mining workflows for historical university
-                course catalogs and archival research datasets.
+                Currently building OCR and data mining workflows for historical university
+                course catalogs, plus portfolio case studies in geospatial analytics,
+                computer vision, AI systems, and applied machine learning.
               </p>
             </div>
           </aside>

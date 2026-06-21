@@ -2,11 +2,9 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { Section } from "@/components/layout/Section";
 import { ProjectGrid } from "@/components/projects/ProjectGrid";
-import { projects } from "@/data/projects";
+import { featuredProjects, supportingProjects } from "@/data/projects";
 
 export function FeaturedProjects() {
-  const featuredProjects = projects.filter((project) => project.featured);
-
   return (
     <Section id="projects">
       <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
@@ -18,8 +16,8 @@ export function FeaturedProjects() {
             Projects that show the work behind the keywords.
           </h2>
           <p className="mt-4 text-lg leading-8 text-ink-700 dark:text-ink-300">
-            These projects focus on geospatial analysis, OCR, data mining, research
-            workflows, and practical systems for turning complex data into usable outputs.
+            These projects show research data infrastructure, geospatial analytics,
+            computer vision workflows, OCR/data mining, AI systems, and applied ML.
           </p>
         </div>
         <Link
@@ -31,6 +29,17 @@ export function FeaturedProjects() {
         </Link>
       </div>
       <ProjectGrid projects={featuredProjects} className="mt-10" />
+      <div className="mt-16 border-t border-ink-200 pt-10 dark:border-white/10">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-ink-500 dark:text-ink-400">
+            Supporting Projects
+          </p>
+          <h3 className="mt-3 text-2xl font-semibold tracking-tight text-ink-950 dark:text-white">
+            Additional analytics and machine learning foundations.
+          </h3>
+        </div>
+        <ProjectGrid projects={supportingProjects} className="mt-8" />
+      </div>
     </Section>
   );
 }

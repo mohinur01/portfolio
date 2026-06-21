@@ -45,7 +45,7 @@ export function Navbar() {
             className="focus-ring rounded-md p-2 text-ink-600 transition hover:bg-ink-100 hover:text-ink-950 dark:text-ink-300 dark:hover:bg-white/10 dark:hover:text-white"
             aria-label="View GitHub profile"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             <Github className="h-4 w-4" aria-hidden />
           </a>
@@ -54,7 +54,7 @@ export function Navbar() {
             className="focus-ring rounded-md p-2 text-ink-600 transition hover:bg-ink-100 hover:text-ink-950 dark:text-ink-300 dark:hover:bg-white/10 dark:hover:text-white"
             aria-label="View LinkedIn profile"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             <Linkedin className="h-4 w-4" aria-hidden />
           </a>
@@ -129,7 +129,7 @@ export function Navbar() {
               className="focus-ring rounded-md border border-ink-200 p-3 text-ink-700 dark:border-white/15 dark:text-ink-200"
               aria-label="View GitHub profile"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               <Github className="h-4 w-4" aria-hidden />
             </a>
@@ -138,7 +138,7 @@ export function Navbar() {
               className="focus-ring rounded-md border border-ink-200 p-3 text-ink-700 dark:border-white/15 dark:text-ink-200"
               aria-label="View LinkedIn profile"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               <Linkedin className="h-4 w-4" aria-hidden />
             </a>

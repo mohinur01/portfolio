@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Mohinur Yusufjanova",
-  title: "Mohinur Yusufjanova | Data Science, ML, AI & Research Software Portfolio",
+  title: "Mohinur Yusufjanova | AI Systems, Geospatial Analytics & Research Data Infrastructure",
   description:
-    "Portfolio of Mohinur Yusufjanova, an MS Data Science student at Colorado School of Mines building machine learning, geospatial analytics, OCR, data mining, and research software workflows.",
+    "Portfolio of Mohinur Yusufjanova, an MS Data Science student building AI systems, research data infrastructure, geospatial analytics, computer vision workflows, OCR, and large-scale information extraction pipelines.",
   url: "https://replace-with-your-vercel-domain.vercel.app", // TODO: Replace after deploying to Vercel.
   location: "Fort Collins, CO",
   email: "mohinur_yusufjanova@mines.edu",
@@ -12,10 +12,14 @@ export const siteConfig = {
     "Data Science",
     "Machine Learning",
     "Artificial Intelligence",
+    "AI Systems",
     "Research Assistant",
+    "Research Data Infrastructure",
     "Software Engineering",
     "Geospatial Analysis",
+    "Geospatial Analytics",
     "GIS",
+    "Computer Vision",
     "Python",
     "SQL",
     "OCR",
@@ -27,7 +31,7 @@ export const siteConfig = {
     "Colorado School of Mines"
   ],
   socials: {
-    github: "https://github.com/replace-with-your-github", // TODO: Replace with your real GitHub URL.
-    linkedin: "https://www.linkedin.com/in/replace-with-your-linkedin" // TODO: Replace with your real LinkedIn URL.
+    github: "https://github.com/mohinur01",
+    linkedin: "https://www.linkedin.com/in/nur-yusufjanova"
   }
 };

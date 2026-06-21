@@ -28,11 +28,11 @@ export function ContactCTA({ standalone = false }: { standalone?: boolean }) {
               <Mail className="h-4 w-4" aria-hidden />
               {siteConfig.email}
             </ButtonLink>
-            <ButtonLink href={siteConfig.socials.linkedin} variant="secondary" target="_blank" rel="noreferrer" className="w-full justify-start border-white/15 bg-white/10 text-white hover:bg-white/15">
+            <ButtonLink href={siteConfig.socials.linkedin} variant="secondary" target="_blank" rel="noopener noreferrer" className="w-full justify-start border-white/15 bg-white/10 text-white hover:bg-white/15">
               <Linkedin className="h-4 w-4" aria-hidden />
               LinkedIn
             </ButtonLink>
-            <ButtonLink href={siteConfig.socials.github} variant="secondary" target="_blank" rel="noreferrer" className="w-full justify-start border-white/15 bg-white/10 text-white hover:bg-white/15">
+            <ButtonLink href={siteConfig.socials.github} variant="secondary" target="_blank" rel="noopener noreferrer" className="w-full justify-start border-white/15 bg-white/10 text-white hover:bg-white/15">
               <Github className="h-4 w-4" aria-hidden />
               GitHub
             </ButtonLink>

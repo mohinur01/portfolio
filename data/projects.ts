@@ -648,5 +648,19 @@ export function getProjectBySlug(slug: string) {
   return projects.find((project) => project.slug === slug);
 }
 
+const flagshipProjectSlugs = [
+  "university-course-catalog-mining-pipeline",
+  "solar-energy-site-suitability-analysis",
+  "image-enhancement-monocular-slam"
+] as const;
+
+export const flagshipProjects = projects.filter((project) =>
+  flagshipProjectSlugs.includes(project.slug as (typeof flagshipProjectSlugs)[number])
+);
+
+export const additionalProjects = projects.filter(
+  (project) => !flagshipProjectSlugs.includes(project.slug as (typeof flagshipProjectSlugs)[number])
+);
+
 export const featuredProjects = projects.filter((project) => project.featured);
 export const supportingProjects = projects.filter((project) => project.deEmphasized);

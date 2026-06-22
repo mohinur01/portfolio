@@ -1,13 +1,12 @@
 export const siteConfig = {
-  name: "Mohinur Yusufjanova",
-  title: "Mohinur Yusufjanova | AI Systems, Geospatial Analytics & Research Data Infrastructure",
+  name: "Nur Yusufjanova",
+  title: "Nur Yusufjanova | AI Systems, Geospatial Analytics & Research Data Infrastructure",
   description:
-    "Portfolio of Mohinur Yusufjanova, an MS Data Science student building AI systems, research data infrastructure, geospatial analytics, computer vision workflows, OCR, and large-scale information extraction pipelines.",
+    "Portfolio of Nur Yusufjanova, an MS Data Science student building AI systems, research data infrastructure, geospatial analytics, computer vision workflows, OCR, and large-scale information extraction pipelines.",
   url: "https://replace-with-your-vercel-domain.vercel.app", // TODO: Replace after deploying to Vercel.
-  location: "Fort Collins, CO",
   email: "mohinur_yusufjanova@mines.edu",
   phone: "(970) 732-1952",
-  resumeUrl: "/resume/Mohinur-Yusufjanova-Resume.pdf",
+  resumeUrl: "/resume/Nur-Yusufjanova-Resume.pdf",
   keywords: [
     "Data Science",
     "Machine Learning",

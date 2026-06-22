@@ -7,7 +7,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-5 text-sm text-ink-600 dark:text-ink-300 md:flex-row md:items-center md:justify-between">
         <p>© {new Date().getFullYear()} {siteConfig.name}. Built with Next.js and Tailwind CSS.</p>
         <div className="flex items-center gap-3">
-          <a href={`mailto:${siteConfig.email}`} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="Email Mohinur">
+          <a href={`mailto:${siteConfig.email}`} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="Email Nur">
             <Mail className="h-4 w-4" aria-hidden />
           </a>
           <a href={siteConfig.socials.github} className="focus-ring rounded-md p-2 hover:text-ink-950 dark:hover:text-white" aria-label="View GitHub profile" target="_blank" rel="noopener noreferrer">

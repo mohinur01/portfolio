@@ -52,12 +52,6 @@ const personJsonLd = {
   name: siteConfig.name,
   email: siteConfig.email,
   jobTitle: "Data Science Master's Student and Research Assistant",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Fort Collins",
-    addressRegion: "CO",
-    addressCountry: "US"
-  },
   affiliation: {
     "@type": "CollegeOrUniversity",
     name: "Colorado School of Mines"

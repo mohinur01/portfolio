@@ -7,16 +7,25 @@ import { cn } from "@/lib/utils";
 
 const allCategory = "All";
 
-export function ProjectFilters({ projects }: { projects: Project[] }) {
+export function ProjectFilters({
+  projects,
+  flagshipProjects,
+  additionalProjects
+}: {
+  projects: Project[];
+  flagshipProjects: Project[];
+  additionalProjects: Project[];
+}) {
   const [activeCategory, setActiveCategory] = useState<ProjectCategory | typeof allCategory>(allCategory);
+  const showCuratedView = activeCategory === allCategory;
 
   const filteredProjects = useMemo(() => {
-    if (activeCategory === allCategory) {
+    if (showCuratedView) {
       return projects;
     }
 
     return projects.filter((project) => project.categories.includes(activeCategory));
-  }, [activeCategory, projects]);
+  }, [activeCategory, projects, showCuratedView]);
 
   return (
     <div>
@@ -42,7 +51,54 @@ export function ProjectFilters({ projects }: { projects: Project[] }) {
           );
         })}
       </div>
-      <ProjectGrid projects={filteredProjects} className="mt-8" />
+
+      {showCuratedView ? (
+        <div className="mt-10 space-y-14">
+          <section aria-labelledby="flagship-projects-heading">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-accent-700 dark:text-accent-100">
+                  Flagship Case Studies
+                </p>
+                <h2 id="flagship-projects-heading" className="mt-2 text-2xl font-semibold tracking-tight text-ink-950 dark:text-white">
+                  The strongest evidence of research, systems thinking, and technical depth.
+                </h2>
+              </div>
+              <p className="max-w-md text-sm leading-6 text-ink-600 dark:text-ink-300">
+                Start here if you want the clearest view of how I turn messy data into usable systems.
+              </p>
+            </div>
+            <ProjectGrid
+              projects={flagshipProjects}
+              variant="featured"
+              className="mt-7 xl:grid-cols-3"
+            />
+          </section>
+
+          <section aria-labelledby="additional-projects-heading">
+            <div className="border-t border-ink-200 pt-10 dark:border-white/10">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-ink-500 dark:text-ink-400">
+                Additional Projects
+              </p>
+              <h2 id="additional-projects-heading" className="mt-2 text-2xl font-semibold tracking-tight text-ink-950 dark:text-white">
+                Supporting AI, ML, geospatial, and analytics work.
+              </h2>
+            </div>
+            <ProjectGrid
+              projects={additionalProjects}
+              variant="compact"
+              className="mt-7 lg:grid-cols-2 xl:grid-cols-2"
+            />
+          </section>
+        </div>
+      ) : (
+        <div className="mt-10">
+          <p className="text-sm font-semibold text-ink-600 dark:text-ink-300">
+            Showing {filteredProjects.length} {filteredProjects.length === 1 ? "project" : "projects"} in {activeCategory}.
+          </p>
+          <ProjectGrid projects={filteredProjects} variant="standard" className="mt-7 lg:grid-cols-2 xl:grid-cols-2" />
+        </div>
+      )}
     </div>
   );
 }

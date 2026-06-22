@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Resume overview for Mohinur Yusufjanova, MS Data Science student focused on machine learning, geospatial analysis, data mining, and research software."
+    "Resume overview for Nur Yusufjanova, MS Data Science student focused on machine learning, geospatial analysis, data mining, and research software."
 };
 
 export default function ResumePage() {
@@ -47,7 +47,7 @@ export default function ResumePage() {
               <div key={item.school}>
                 <h3 className="font-semibold text-ink-950 dark:text-white">{item.degree}</h3>
                 <p className="mt-1 text-sm text-ink-600 dark:text-ink-300">
-                  {item.school} · {item.location}
+                  {item.school}
                 </p>
                 <p className="mt-1 text-sm text-ink-600 dark:text-ink-300">
                   {item.timeline} · GPA {item.gpa}

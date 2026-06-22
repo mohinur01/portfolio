@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Section } from "@/components/layout/Section";
 import { siteConfig } from "@/data/siteConfig";
@@ -36,10 +36,6 @@ export function ContactCTA({ standalone = false }: { standalone?: boolean }) {
               <Github className="h-4 w-4" aria-hidden />
               GitHub
             </ButtonLink>
-            <div className="flex items-center gap-2 rounded-md border border-white/15 bg-white/10 px-4 py-3 text-sm text-ink-200">
-              <MapPin className="h-4 w-4" aria-hidden />
-              {siteConfig.location}
-            </div>
           </div>
         </div>
       </div>

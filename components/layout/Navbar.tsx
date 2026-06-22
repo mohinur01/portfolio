@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { href: "/#projects", label: "Projects" },
   { href: "/#skills", label: "Skills" },
+  { href: "/#education", label: "Education" },
   { href: "/#experience", label: "Experience" },
   { href: "/#about", label: "About" },
   { href: "/contact", label: "Contact" }
@@ -24,7 +25,7 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-40 border-b border-ink-200/80 bg-white/85 backdrop-blur-xl dark:border-white/10 dark:bg-ink-950/85">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8 lg:px-10">
         <Link href="/" className="focus-ring rounded-md text-sm font-bold tracking-tight">
-          Mohinur Yusufjanova
+          Nur Yusufjanova
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">
@@ -120,7 +121,7 @@ export function Navbar() {
             <a
               href={`mailto:${siteConfig.email}`}
               className="focus-ring rounded-md border border-ink-200 p-3 text-ink-700 dark:border-white/15 dark:text-ink-200"
-              aria-label="Email Mohinur"
+              aria-label="Email Nur"
             >
               <Mail className="h-4 w-4" aria-hidden />
             </a>

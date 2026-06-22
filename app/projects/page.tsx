@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { ProjectFilters } from "@/components/projects/ProjectFilters";
 import { Section } from "@/components/layout/Section";
-import { projects } from "@/data/projects";
+import { additionalProjects, flagshipProjects, projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Case studies in research infrastructure, geospatial analytics, computer vision, AI systems, OCR/data mining, and applied data science by Mohinur Yusufjanova."
+    "Case studies in research infrastructure, geospatial analytics, computer vision, AI systems, OCR/data mining, and applied data science by Nur Yusufjanova."
 };
 
 export default function ProjectsPage() {
@@ -26,7 +26,11 @@ export default function ProjectsPage() {
         </p>
       </div>
       <div className="mt-12">
-        <ProjectFilters projects={projects} />
+        <ProjectFilters
+          projects={projects}
+          flagshipProjects={flagshipProjects}
+          additionalProjects={additionalProjects}
+        />
       </div>
     </Section>
   );

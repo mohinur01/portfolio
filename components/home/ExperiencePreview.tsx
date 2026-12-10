@@ -1,4 +1,4 @@
-import { BookOpenCheck, CalendarDays, FlaskConical, type LucideIcon } from "lucide-react";
+import { BookOpenCheck, CalendarDays, FlaskConical, ScanEye, type LucideIcon } from "lucide-react";
 import { Section } from "@/components/layout/Section";
 import { MotionReveal } from "@/components/ui/MotionReveal";
 import { experience } from "@/data/experience";
@@ -7,7 +7,6 @@ import { cn } from "@/lib/utils";
 type ExperienceStyle = {
   icon: LucideIcon;
   iconClassName: string;
-  chipClassName: string;
 };
 
 const experienceStyles: ExperienceStyle[] = [
@@ -15,15 +14,16 @@ const experienceStyles: ExperienceStyle[] = [
     icon: FlaskConical,
     iconClassName:
       "border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-100",
-    chipClassName:
-      "border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-100"
+  },
+  {
+    icon: ScanEye,
+    iconClassName:
+      "border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-400/25 dark:bg-violet-400/10 dark:text-violet-100"
   },
   {
     icon: BookOpenCheck,
     iconClassName:
       "border-blue-200 bg-blue-50 text-blue-700 dark:border-blue-400/25 dark:bg-blue-400/10 dark:text-blue-100",
-    chipClassName:
-      "border-blue-200 bg-blue-50 text-blue-700 dark:border-blue-400/25 dark:bg-blue-400/10 dark:text-blue-100"
   }
 ];
 
@@ -39,13 +39,9 @@ export function ExperiencePreview() {
             Applied Experience
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink-950 dark:text-white sm:text-4xl">
-            Research and Teaching
+            Research, Internship & Teaching
           </h2>
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-accent-600 dark:bg-accent-100" />
-          <p className="mt-5 text-base leading-7 text-ink-700 dark:text-ink-300">
-            Practical work in research data workflows, technical feedback, and
-            reproducible analysis.
-          </p>
         </div>
       </MotionReveal>
 
@@ -77,9 +73,11 @@ export function ExperiencePreview() {
                       <CalendarDays className="h-4 w-4 text-accent-700 dark:text-accent-100" aria-hidden />
                       {role.timeline}
                     </span>
-                    <p className="mt-4 text-sm font-semibold uppercase tracking-[0.16em] text-accent-700 dark:text-accent-100">
-                      {role.organization}
-                    </p>
+                    {role.organization && (
+                      <p className="mt-3 text-sm font-semibold text-accent-700 dark:text-accent-100">
+                        {role.organization}
+                      </p>
+                    )}
                   </div>
 
                   <div>
@@ -99,19 +97,8 @@ export function ExperiencePreview() {
                       {role.summary}
                     </p>
 
-                    <div className="mt-5 flex flex-wrap gap-2">
-                      {role.skills.slice(0, 6).map((skill) => (
-                        <span
-                          key={skill}
-                          className={cn("rounded-md border px-2.5 py-1 text-xs font-semibold", style.chipClassName)}
-                        >
-                          {skill}
-                        </span>
-                      ))}
-                    </div>
-
-                    <ul className="mt-7 grid gap-x-8 gap-y-3 md:grid-cols-2">
-                      {role.highlights.slice(0, 4).map((highlight) => (
+                    <ul className="mt-4 space-y-2">
+                      {role.highlights.map((highlight) => (
                         <li key={highlight} className="flex gap-3 text-sm leading-6 text-ink-700 dark:text-ink-300">
                           <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-600 dark:bg-accent-100" />
                           <span>{highlight}</span>

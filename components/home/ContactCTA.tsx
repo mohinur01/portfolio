@@ -15,12 +15,10 @@ export function ContactCTA({ standalone = false }: { standalone?: boolean }) {
               Contact
             </p>
             <HeadingTag className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-              Let&apos;s connect about data science, ML, AI, research, or software roles.
+              Let&apos;s talk data.
             </HeadingTag>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-ink-200">
-              I&apos;m interested in opportunities where I can work with real-world data,
-              build reproducible systems, and turn complex information into useful
-              insights.
+              I&apos;m interested in internships in data science, analytics, and research.
             </p>
           </div>
           <div className="space-y-3">

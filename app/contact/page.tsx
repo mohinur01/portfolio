@@ -4,7 +4,7 @@ import { ContactCTA } from "@/components/home/ContactCTA";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Nur Yusufjanova for data science, machine learning, AI research, and software engineering opportunities."
+    "Contact Nur Yusufjanova about internships in data science, analytics, and research."
 };
 
 export default function ContactPage() {

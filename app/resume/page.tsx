@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/siteConfig";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Resume overview for Nur Yusufjanova, MS Data Science student focused on machine learning, geospatial analysis, data mining, and research software."
+    "Resume for Nur Yusufjanova, an MS Data Science student with experience in research data pipelines, business intelligence, and computer vision."
 };
 
 export default function ResumePage() {
@@ -23,7 +23,7 @@ export default function ResumePage() {
             Resume
           </p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-ink-950 dark:text-white sm:text-5xl">
-            Data science, research, and software experience.
+            Research, reporting, and teaching experience
           </h1>
           <p className="mt-5 text-lg leading-8 text-ink-700 dark:text-ink-300">
             A recruiter-friendly overview of my education, technical skills, research
@@ -71,7 +71,7 @@ export default function ResumePage() {
                   <h3 className="font-semibold text-ink-950 dark:text-white">{role.title}</h3>
                   <span className="text-sm text-ink-500 dark:text-ink-400">{role.timeline}</span>
                 </div>
-                <p className="mt-1 text-sm text-ink-600 dark:text-ink-300">{role.organization}</p>
+                {role.organization && <p className="mt-1 text-sm text-ink-600 dark:text-ink-300">{role.organization}</p>}
                 <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-700 dark:text-ink-300">
                   {role.highlights.map((highlight) => (
                     <li key={highlight}>{highlight}</li>
